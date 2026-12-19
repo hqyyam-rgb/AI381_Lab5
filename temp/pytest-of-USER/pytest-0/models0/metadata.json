@@ -1,0 +1,8 @@
+{
+  "model_version": "local",
+  "data_file": "data/churn_v1.csv",
+  "data_sha256": "76a6447e764b",
+  "auc": 0.798,
+  "f1": 0.495,
+  "trained_at": "2026-11-15T19:25:36+00:00"
+}
