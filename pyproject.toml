@@ -1,6 +1,7 @@
 [tool.ruff]
 line-length = 125
 target-version = "py312"
+extend-exclude = [".venv_lab3"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]
