@@ -1,13 +1,13 @@
-# Lab 2: test every pull request; on main, build, smoke-test, scan and publish the image.
+# Lab 2: test every pull request; on master, build, smoke-test, scan and publish the image.
 # Every third-party action is pinned to a full commit SHA (tags can be moved: see the Trivy
 # compromise of March 2026). Update pins on purpose, never by accident.
 name: ci
 
 on:
-  pull_request:          # every pull request: `test` is the required check that protects main
-    branches: [main]
+  pull_request:          # every pull request: `test` is the required check that protects master 
+    branches: [master]
   push:                  # build and publish only when the service itself changes
-    branches: [main]
+    branches: [master]
     paths:
       - "src/**"
       - "tests/**"
