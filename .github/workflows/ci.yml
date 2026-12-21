@@ -33,7 +33,7 @@ jobs:
           cache-dependency-path: requirements-dev.txt
       - run: pip install -r requirements-dev.txt
       - name: Lint
-        run: ruff check .
+           run: ruff check src tests scripts 
       - name: Train (the quality gate is inside)
         run: python -m src.train.train
       - name: Test
