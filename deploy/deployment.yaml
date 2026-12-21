@@ -1,4 +1,4 @@
-cat > deploy/deployment.yaml <<'EOF'
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -23,7 +23,8 @@ spec:
         - name: churn-api
           image: hqyyam-rgb/ai381-lab5:latest
           ports:
-            - containerPort: 8000
+            - name: http
+              containerPort: 8000
           resources:
             requests:
               cpu: 100m
@@ -45,4 +46,3 @@ spec:
             capabilities:
               drop:
                 - ALL
-EOF
