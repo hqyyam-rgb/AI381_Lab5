@@ -3,10 +3,13 @@ kind: Service
 metadata:
   name: churn-api
   namespace: ai381
+  labels:
+    app: churn-api
 spec:
   selector:
     app: churn-api
   ports:
-    - port: 8000
+    - name: http
+      port: 8000
       targetPort: 8000
   type: ClusterIP
